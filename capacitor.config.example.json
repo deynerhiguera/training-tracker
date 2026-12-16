@@ -1,0 +1,18 @@
+{
+  "appId": "com.deyner.training",
+  "appName": "Training",
+  "webDir": "public",
+  "server": {
+    "url": "https://training-tracker.YOUR-SUBDOMAIN.workers.dev",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#ffffff"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "disable",
+      "style": "LIGHT"
+    }
+  }
+}

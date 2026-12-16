@@ -1,0 +1,25 @@
+{
+  "name": "training-tracker",
+  "version": "1.0.0",
+  "description": "Personal training tracker (PWA) + MCP connector for Claude",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "tsc",
+    "db:migrate:local": "wrangler d1 migrations apply training --local",
+    "db:migrate": "wrangler d1 migrations apply training --remote",
+    "import:fitnotes": "python3 scripts/import_fitnotes.py"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3",
+    "@cloudflare/workers-types": "^5.20261208.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.172.1"
+  },
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1"
+  }
+}

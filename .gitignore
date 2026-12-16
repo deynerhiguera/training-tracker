@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+.dev.vars
+data/
+*.fitnotes
+
+# Your own server settings: copy them from the .example files
+wrangler.jsonc
+capacitor.config.json
+
+android/.idea/
+.playwright-mcp/
